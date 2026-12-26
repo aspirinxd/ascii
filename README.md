@@ -31,7 +31,7 @@ cd ascii
 On Arch:
 
 ```bash
-python as.py /path/to/video.mp4 --speed 1
+python ascii.py /path/to/video.mp4 --speed 1
 ```
 
 On Ubuntu / Debian, use `python3` instead of `python`.
@@ -60,7 +60,7 @@ py -m pip install opencv-python numpy
 ### Step 4: Play a video
 
 ```bat
-py as.py "C:\path\to\video.mp4" --speed 1
+py ascii.py "C:\path\to\video.mp4" --speed 1
 ```
 
 ## Tips
